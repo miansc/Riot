@@ -1,0 +1,125 @@
+{
+  "impostor": {
+    "categories": {
+      "Objetos": [
+        "Sofá", "Frigorífico", "Espelho", "Telefone", "Tesoura", "Lápis", "Caderno", "Garrafa", "Câmara", "Mochila",
+        "Escova de dentes", "Micro-ondas", "Teclado", "Rato", "Ventoinha", "Aspirador", "Almofada", "Candeeiro", "Tapete", "Tacho",
+        "Prato", "Faca", "Garfo", "Colher", "Cálice", "Chave", "Cadeado", "Guarda-chuva", "Óculos", "Relógio",
+        "Pulseira", "Anel", "Brinco", "Colar", "Chapéu", "Cinto", "Sapatos", "Meias", "Toalha", "Sabonete",
+        "Champô", "Pente", "Secador", "Perfume", "Maquilhagem", "Fogão", "Quadro", "Vaso", "Livro", "Caixa"
+      ],
+      "Animais": [
+        "Cão", "Gato", "Cavalo", "Vaca", "Porco", "Ovelha", "Galinha", "Pato", "Leão", "Tigre",
+        "Elefante", "Girafa", "Macaco", "Urso", "Lobo", "Raposa", "Veado", "Coelho", "Rato", "Esquilo",
+        "Pássaro", "Águia", "Coruja", "Pinguim", "Avestruz", "Cobra", "Lagarto", "Crocodilo", "Tartaruga", "Sapo",
+        "Peixe", "Tubarão", "Baleia", "Golfinho", "Polvo", "Lula", "Caranguejo", "Estrela-do-mar", "Água-viva", "Cavalo-marinho",
+        "Inseto", "Borboleta", "Abelha", "Formiga", "Aranha", "Escorpião", "Minhoca", "Caracol", "Morcego", "Rinoceronte"
+      ],
+      "Locais": [
+        "Casa", "Apartamento", "Escola", "Universidade", "Biblioteca", "Hospital", "Clínica", "Supermercado", "Padaria", "Talho",
+        "Farmácia", "Restaurante", "Bar", "Café", "Cinema", "Teatro", "Museu", "Galeria de arte", "Igreja", "Templo",
+        "Banco", "Correios", "Esquadra de Polícia", "Quartel de Bombeiros", "Câmara Municipal", "Praça", "Parque", "Jardim", "Praia", "Montanha",
+        "Floresta", "Deserto", "Ilha", "Rio", "Lago", "Cascata", "Gruta", "Estádio", "Pavilhão", "Piscina",
+        "Ginásio", "Aeroporto", "Central de Autocarros", "Estação de Comboios", "Estação de Metro", "Porto", "Hotel", "Motel", "Pousada", "Casino"
+      ],
+      "Comida e Bebida": [
+        "Arroz", "Feijão", "Bife", "Frango", "Peixe", "Omelete", "Massa", "Pizza", "Hambúrguer", "Cachorro-quente",
+        "Sandes", "Salada", "Sopa", "Caldo", "Rissol", "Croquete", "Empada", "Bifana", "Queijo", "Fiambre",
+        "Pão", "Torrada", "Bolacha", "Bolo", "Tarte", "Gelado", "Chocolate", "Rebuçado", "Pastilha elástica", "Pipocas",
+        "Maçã", "Banana", "Laranja", "Uva", "Morango", "Melancia", "Ananás", "Papaia", "Água", "Café",
+        "Chá", "Leite", "Sumo", "Refrigerante", "Cerveja", "Vinho", "Vodka", "Whisky", "Champanhe", "Aguardente"
+      ],
+      "Profissões": [
+        "Médico", "Enfermeiro", "Dentista", "Fisioterapeuta", "Psicólogo", "Advogado", "Juiz", "Engenheiro", "Arquiteto", "Professor",
+        "Diretor", "Estudante", "Polícia", "Bombeiro", "Soldado", "Piloto", "Motorista", "Mecânico", "Eletricista", "Canalizador",
+        "Pedreiro", "Pintor", "Carpinteiro", "Jardineiro", "Agricultor", "Pescador", "Cozinheiro", "Empregado de mesa", "Padeiro", "Talhante",
+        "Vendedor", "Empregado de balcão", "Operador de caixa", "Cabeleireiro", "Maquilhador", "Manicure", "Modelo", "Ator", "Cantor", "Músico",
+        "Bailarino", "Escritor", "Jornalista", "Fotógrafo", "Designer", "Programador", "Cientista", "Investigador", "Astronauta", "Político"
+      ],
+      "Celebridades": [
+        "Cristiano Ronaldo", "Lionel Messi", "Madonna", "Michael Jackson", "Leonardo DiCaprio", "Brad Pitt", "Angelina Jolie", "Tom Cruise", "Beyoncé", "Rihanna",
+        "Taylor Swift", "Eminem", "Justin Bieber", "Selena Gomez", "Will Smith", "Johnny Depp", "Marilyn Monroe", "Elvis Presley", "Freddie Mercury", "Albert Einstein",
+        "Oprah Winfrey", "Kim Kardashian", "Neymar", "Pelé", "José Mourinho", "Shakira", "Adele", "Ed Sheeran", "Bruno Mars", "Dwayne Johnson",
+        "Zendaya", "Tom Holland", "Chris Hemsworth", "Scarlett Johansson", "Robert Downey Jr", "Meryl Streep", "Morgan Freeman", "Keanu Reeves", "Lady Gaga", "Katy Perry",
+        "Ariana Grande", "Drake", "Snoop Dogg", "David Beckham", "Miley Cyrus", "Justin Timberlake", "Harry Styles", "Shawn Mendes", "Billie Eilish", "Cardi B"
+      ],
+      "Música": [
+        "Guitarra", "Piano", "Bateria", "Violino", "Baixo", "Flauta", "Saxofone", "Trompete", "Harpa", "Clarinete",
+        "Violoncelo", "Acordeão", "Sintetizador", "Pandeireta", "Triângulo", "Microfone", "Auscultadores", "Colunas", "Discoteca", "Concerto",
+        "Festival", "Orquestra", "Maestro", "Sinfonia", "Coro", "Ópera", "Rock", "Pop", "Jazz", "Blues",
+        "Hip-hop", "Rap", "Música Clássica", "Eletrónica", "Reggae", "Fado", "Pimba", "Metal", "Punk", "K-pop",
+        "Banda sonora", "Álbum", "Vinil", "Cassete", "Spotify", "Rádio", "Videoclipe", "Refrão", "Melodia", "Ritmo"
+      ],
+      "Caos": [
+        "Tempo", "Espaço", "Gravidade", "Amor", "Ódio", "Medo", "Coragem", "Felicidade", "Tristeza", "Esperança",
+        "Desespero", "Vida", "Morte", "Alma", "Espírito", "Deus", "Diabo", "Inferno", "Paraíso", "Magia",
+        "Ilusão", "Sonho", "Pesadelo", "Realidade", "Fantasia", "Destino", "Sorte", "Azar", "Carma", "Universos paralelos",
+        "Viagem no tempo", "Extraterrestre", "Fantasma", "Monstro", "Zombie", "Vampiro", "Lobisomem", "Super-herói", "Vilão", "Segredo",
+        "Verdade", "Mentira", "Justiça", "Injustiça", "Liberdade", "Prisão", "Vácuo", "Caos", "Ordem", "Paradoxo"
+      ]
+    }
+  },
+  "never_have_i_ever": [
+    "Eu nunca menti sobre a minha idade.",
+    "Eu nunca enviei uma mensagem à pessoa errada.",
+    "Eu nunca fingi estar doente para me baldar a algo.",
+    "Eu nunca cusquei o telemóvel de alguém.",
+    "Eu nunca roubei nada de um hotel."
+  ],
+  "timebomb_categories": [
+    "Tipos de fruta", "Filmes com o Tom Cruise", "Marcas de carros", 
+    "Coisas que encontras numa cozinha", "Países europeus", "Animais que põem ovos"
+  ],
+  "ring_of_fire": {
+    "2": "Tu - Escolhes alguém para beber.",
+    "3": "Eu - Tu bebes.",
+    "4": "Senhoras - Todas as mulheres bebem.",
+    "5": "Polegar - Põe o polegar na mesa. O último a fazê-lo bebe.",
+    "6": "Homens - Todos os homens bebem.",
+    "7": "Céu - Aponta para cima. O último bebe.",
+    "8": "Parceiro - Escolhe um parceiro. Sempre que tu beberes, ele também bebe.",
+    "9": "Rima - Diz uma palavra. Toda a gente tem de rimar com ela.",
+    "10": "Categorias - Escolhe uma categoria. Os jogadores dizem algo dessa categoria à vez.",
+    "J": "Regra - Inventa uma regra para o resto do jogo.",
+    "Q": "Perguntas - Faz uma pergunta. Têm de responder com outra pergunta.",
+    "K": "Copo do Rei - Deita um pouco da tua bebida para o copo do meio. O 4º Rei a sair bebe tudo.",
+    "A": "Cascata - Todos começam a beber. Não podes parar até que a pessoa à tua direita pare."
+  },
+  "random_challenges": [
+    "Faz 10 flexões ou bebe.",
+    "Deixa o grupo ver o teu histórico de pesquisa ou bebe 2 golos.",
+    "Aplica um sotaque durante as próximas 3 rondas.",
+    "Deixa outro jogador mandar uma mensagem do teu telemóvel ou bebe 3 golos."
+  ],
+  "truth_dare": {
+    "truths": [
+      "Qual é a tua memória mais embaraçosa?",
+      "Quem é o teu amor secreto?",
+      "Qual foi a maior mentira que já contaste?"
+    ],
+    "dares": [
+      "Mostra ao grupo a última foto da tua galeria.",
+      "Liga a um contacto aleatório e canta-lhe os Parabéns.",
+      "Deixa a pessoa à tua direita desenhar-te algo na cara com uma caneta."
+    ]
+  },
+  "most_likely_to": [
+    "Quem é mais provável vir a ser milionário?",
+    "Quem é mais provável vir a ser preso?",
+    "Quem é mais provável sobreviver a um apocalipse zombie?",
+    "Quem é mais provável passar vergonha em público?"
+  ],
+  "higher_or_lower": "É um jogo de cartas, logo não precisa de texto.",
+  "do_or_drink": [
+    "Troca uma peça de roupa com a pessoa à tua esquerda ou bebe 2 golos.",
+    "Come uma colherada de molho picante ou bebe.",
+    "Deixa o grupo publicar algo nas tuas redes sociais ou bebe 3 golos."
+  ],
+  "heads_up": {
+    "categories": {
+      "Animais": ["Leão", "Elefante", "Girafa", "Pinguim", "Canguru", "Chita"],
+      "Filmes": ["Inception", "Matrix", "Titanic", "Avatar", "Jurassic Park", "Shrek"],
+      "Celebridades": ["Tom Cruise", "Beyonce", "Leonardo DiCaprio", "Taylor Swift", "Brad Pitt", "Zendaya"]
+    }
+  }
+}
